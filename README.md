@@ -1,94 +1,156 @@
-# Hi 👋! I am Hoorain Ali a Full-stack developer
-
-🧠 Learning agentic AI and OpenAI Agents SDK  
-🚀 Deploying apps with AWS  
-🎯 Exploring Python, FastAPI, and pandas  
-🎨 Fan of animations, clean design, and creative tools  
-👩‍💻 Building bots, dashboards, editors — and mentoring too!  
-
-> I believe learning by doing is the best way to grow 💪  
-> Let’s build something magical together!
-
----
-
-## My Tech Stack
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-</div>
-
-<br>
-
----
-
-<br>
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=syeda-hoorain-ali&hide_title=false&hide_rank=false&show_icons=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=syeda-hoorain-ali&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=radical&hide_border=false" height="150" alt="languages graph"  />
-
-  <img src="https://streak-stats.demolab.com?user=syeda-hoorain-ali&locale=en&mode=daily&theme=radical&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" /> <br>
-</div>
-
-## 🌐 Social Media
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/syedahoorainali/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://x.com/syedahorainali" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo" />
-  </a>
-  <a href="https://discord.com/channels/@me/1110323737984762016" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo" />
-  </a>
-  <a href="https://www.youtube.com/@agentia-world" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo" />
-  </a>
-  <a href="https://medium.com/@syedahoorainali" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="52" height="40" alt="medium logo" />
-  </a>
-  <a href="https://www.instagram.com/syeda_hoorain_ali/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" />
-  </a>
-</div>
-
-<br>
-
----
-
-<br clear="both">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-dark.svg" alt="Syeda Hoorain Ali, Full-Stack Developer and Agentic AI Engineer" width="100%">
 </picture>
 
-###
+I build full-stack web apps and the AI agents that work inside them, from first spec to Kubernetes.<br>
+Based in Karachi, learning in public with GIAIC and PIAIC.
+
+<a href="https://syeda-hoorain-ali.vercel.app"><img src="./assets/link-portfolio.svg" height="42" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/syedahoorainali/"><img src="./assets/link-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="https://x.com/syedahorainali"><img src="./assets/link-x.svg" height="42" alt="X"></a>
+<a href="https://medium.com/@syedahoorainali"><img src="./assets/link-medium.svg" height="42" alt="Medium"></a>
+<a href="https://www.youtube.com/@agentia-world"><img src="./assets/link-youtube.svg" height="42" alt="YouTube"></a>
+<a href="https://www.instagram.com/syeda_hoorain_ali/"><img src="./assets/link-instagram.svg" height="42" alt="Instagram"></a>
+
+</div>
+
+## Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/syeda-hoorain-ali/learn-mcp/tree/main/step-21-capstone-mcp-app">Stockroom</a></h3>
+      <p>Inventory and purchasing by chat, inside Claude or ChatGPT. Each company sees only its own data, and large orders wait for a manager.</p>
+      <p><sub>MCP Apps · Cloudflare · Neon · Stripe</sub><br><a href="https://youtu.be/E21nSrfRx6I">Demo video</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/syeda-hoorain-ali/crm-digital-fte-factory">CloudStream CRM</a></h3>
+      <p>An AI support agent that answers customers on Gmail, WhatsApp and a web form, and hands off to a human when it should.</p>
+      <p><sub>OpenAI Agents SDK · MCP · Kafka · GKE</sub><br><a href="https://cloudstream-crm.vercel.app">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/syeda-hoorain-ali/buydesk">BuyDesk</a></h3>
+      <p>A Jira app for raising and tracking purchases by chatting with an agent. Agents prepare the request, people decide.</p>
+      <p><sub>Atlassian Forge · Rovo · MCP · TypeScript</sub><br><a href="https://github.com/syeda-hoorain-ali/buydesk/blob/main/docs/BUYDESK_SPEC.md">Read the spec</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/syeda-hoorain-ali/todo-spec-driven-hackathon">TaskFlow</a></h3>
+      <p>One todo app taken through five phases, from a Python console script to microservices with an AI chatbot.</p>
+      <p><sub>Next.js · FastAPI · Kubernetes · Dapr</sub><br><a href="https://taskflow-phase-03.vercel.app">Live demo</a></p>
+    </td>
+  </tr>
+</table>
+
+## Right Now
+
+- Junior Full Stack Developer at **Safock AI**
+- Studying agentic AI at **GIAIC** and **PIAIC**
+- Participating in hackathons
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="./assets/stack/typescript.svg" height="42" alt="TypeScript">
+      <img src="./assets/stack/python.svg" height="42" alt="Python">
+      <img src="./assets/stack/javascript.svg" height="42" alt="JavaScript">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="./assets/stack/next-js.svg" height="42" alt="Next.js">
+      <img src="./assets/stack/react.svg" height="42" alt="React">
+      <img src="./assets/stack/tailwind-css.svg" height="42" alt="Tailwind CSS">
+      <img src="./assets/stack/shadcn-ui.svg" height="42" alt="shadcn/ui">
+      <img src="./assets/stack/three-js.svg" height="42" alt="Three.js">
+      <img src="./assets/stack/docusaurus.svg" height="42" alt="Docusaurus">
+      <img src="./assets/stack/figma.svg" height="42" alt="Figma">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="./assets/stack/fastapi.svg" height="42" alt="FastAPI">
+      <img src="./assets/stack/node-js.svg" height="42" alt="Node.js">
+      <img src="./assets/stack/express.svg" height="42" alt="Express">
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI and agents</b></td>
+    <td>
+      <img src="./assets/stack/openai-agents-sdk.svg" height="42" alt="OpenAI Agents SDK">
+      <img src="./assets/stack/mcp.svg" height="42" alt="MCP">
+      <img src="./assets/stack/claude-code.svg" height="42" alt="Claude Code">
+      <img src="./assets/stack/vercel-ai-sdk.svg" height="42" alt="Vercel AI SDK">
+      <img src="./assets/stack/n8n.svg" height="42" alt="n8n">
+      <img src="./assets/stack/qdrant.svg" height="42" alt="Qdrant">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="./assets/stack/postgresql.svg" height="42" alt="PostgreSQL">
+      <img src="./assets/stack/supabase.svg" height="42" alt="Supabase">
+      <img src="./assets/stack/neon.svg" height="42" alt="Neon">
+      <img src="./assets/stack/mongodb.svg" height="42" alt="MongoDB">
+      <img src="./assets/stack/firebase.svg" height="42" alt="Firebase">
+      <img src="./assets/stack/redis.svg" height="42" alt="Redis">
+      <img src="./assets/stack/kafka.svg" height="42" alt="Kafka">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Integrations</b></td>
+    <td>
+      <img src="./assets/stack/stripe.svg" height="42" alt="Stripe">
+      <img src="./assets/stack/better-auth.svg" height="42" alt="Better Auth">
+      <img src="./assets/stack/twilio.svg" height="42" alt="Twilio">
+      <img src="./assets/stack/resend.svg" height="42" alt="Resend">
+      <img src="./assets/stack/sanity.svg" height="42" alt="Sanity">
+      <img src="./assets/stack/atlassian-forge.svg" height="42" alt="Atlassian Forge">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td>
+      <img src="./assets/stack/pytest.svg" height="42" alt="Pytest">
+      <img src="./assets/stack/playwright.svg" height="42" alt="Playwright">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud and tools</b></td>
+    <td>
+      <img src="./assets/stack/cloudflare.svg" height="42" alt="Cloudflare">
+      <img src="./assets/stack/aws.svg" height="42" alt="AWS">
+      <img src="./assets/stack/google-cloud.svg" height="42" alt="Google Cloud">
+      <img src="./assets/stack/docker.svg" height="42" alt="Docker">
+      <img src="./assets/stack/kubernetes.svg" height="42" alt="Kubernetes">
+      <img src="./assets/stack/dapr.svg" height="42" alt="Dapr">
+      <img src="./assets/stack/helm.svg" height="42" alt="Helm">
+      <img src="./assets/stack/grafana.svg" height="42" alt="Grafana">
+      <img src="./assets/stack/prometheus.svg" height="42" alt="Prometheus">
+      <img src="./assets/stack/github-actions.svg" height="42" alt="GitHub Actions">
+      <img src="./assets/stack/vercel.svg" height="42" alt="Vercel">
+      <img src="./assets/stack/git.svg" height="42" alt="Git">
+    </td>
+  </tr>
+</table>
+
+## GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/stats-light.svg">
+  <img src="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/stats-dark.svg" alt="Contributions, streaks and most used languages" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/syeda-hoorain-ali/syeda-hoorain-ali/output/pacman-contribution-graph-dark.svg" alt="Pac-Man eating through my contribution graph" width="100%">
+</picture>
